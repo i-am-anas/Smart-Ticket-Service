@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Ticketing</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="flex flex-col justify-center items-center">
+    <section id="home" class="home ">
+        <section class="header flex justify-center items-center  w-[1300px] h-[56px] items-center gap-80 mt-8">
+            <img src="images/logo.png" class="w-[90px] h-[90px]">
+            <section class="flex items-center justify-center gap-20 text-1.5xl font-semibold">
+                <button>Home</button>
+                <button>About</button>
+                <button>Contact Us</button>
+                <button>Search</button>
+            </section>
+            <section
+                class="border border-green-500 bg-green-100 w-[110px] h-[50px] rounded-lg flex justify-center items-center">
+                <button class="flex justify-center items-center gap-2">
+                    <h1 class="text-xl font-bold text-green-500 pb-1">Bus</h1>
+                    <img src="images/bus-icon.png" class="w-6 h-6">
+                </button>
+            </section>
+        </section>
+
+        <section class="relative flex flex-col justify-center items-center mt-4">
+            <img src="images/bus.png" class="w-[1300px] h-[500px] object-fill rounded-2xl">
+            <section class="absolute text-green-500 text-5xl font-semibold top-16">
+                Your One Stop Ticketing Service
+            </section>
+            <section class="text-xl absolute top-32">
+                Travel anywhere, anythime without any worries !
+            </section>
+            <section
+                class="absolute bg-green-500 text-2xl font-bold rounded-lg flex justify-center items-center top-44 w-[150px] h-[50px] ">
+                <button id="buyBtn">Buy Tickets</button>
+            </section>
+            <section class=" flex justify-center gap-16 bottom-0 -mt-20 ">
+                <section
+                    class="w-[308px] h-[138px] border-b-4 border-green-500 rounded-2xl bg-white flex justify-center items-center">
+                    <img src="images/people.png">
+                    <section class="flex flex-col ml-2">
+                        <h1 class="text-4xl font-bold pl-3">50K+</h1>
+                        <p class="font-medium text-base pl-3">Registered Users</p>
+                    </section>
+
+                </section>
+                <section
+                    class="w-[308px] h-[138px] border-b-4 border-green-500 rounded-2xl bg-white flex justify-center items-center">
+                    <img src="images/ticket-cupon.png">
+                    <section class="flex flex-col ml-2">
+                        <h1 class="text-4xl font-bold pl-3">1Lack+</h1>
+                        <p class="font-medium text-base pl-5">Ticket Sold</p>
+                    </section>
+                </section>
+                <section
+                    class="w-[308px] h-[138px] border-b-4 border-green-500 rounded-2xl bg-white flex justify-center items-center">
+                    <img src="images/stoppage.png">
+                    <section class="flex flex-col ml-2">
+                        <h1 class="text-4xl font-bold pl-3">80K+</h1>
+                        <p class="font-medium text-base pl-3">Rental Partners</p>
+                    </section>
+                </section>
+            </section>
+        </section>
+
+        <section class="mt-20">
+            <section class="flex justify-center ">
+                <p class="text-4xl font-bold">Best Offers for you</p>
+            </section>
+
+            <section class="flex justify-center gap-24 mt-12">
+                <section
+                    class="relative w-[573px] h-[200px] bg-[#FFBF0F] flex  justify-center items-center rounded-xl ">
+                    <section class="ml-4 mr-4">
+                        <p class="text-6xl font-bold">15% OFF</p>
+                        <p class="text-1xl font-bold">on your next purchase</p>
+                        <p>used by january 2026</p>
+                    </section>
+                    <img src="images/cupon-devider.png">
+                    <section class="ml-4">
+                        <p class="text-1xl font-bold">use</p>
+                        <p class="text-5xl font-bold lora">new15</p>
+                        <p class="text-1xl font-bold">coupon code</p>
+                    </section>
+                </section>
+
+                <section class="relative w-[573px] h-[200px] bg-[#F78C9C] flex justify-center items-center rounded-xl ">
+                    <section class="ml-10">
+                        <p class="text-6xl font-bold">20% OFF</p>
+                        <p class="text-1xl font-bold">on your next purchase</p>
+                        <p>used by january 2026</p>
+                    </section>
+                    <img src="images/cupon-devider.png" class="ml-5">
+                    <section class="mr-2">
+                        <p class="text-1xl font-bold ">use</p>
+                        <p class="text-5xl font-bold lora">couple20</p>
+                        <p class="text-1xl font-bold mt-2">coupon code</p>
+                    </section>
+                </section>
+
+            </section>
+            <section class="flex justify-center items-center mt-20">
+                <button
+                    class="w-[188px] h-[65px] bg-white text-2xl font-bold text-[#1DD100] border-2 border-[#1DD100] rounded-xl">See
+                    All Offers</button>
+            </section>
+        </section>
+
+
+        <section
+            class="relative  w-full h-[1800px] flex flex-col  justify-center items-center mt-10 border-t-2 border-[#1DD100]  rounded-t-[5rem] bg-[#F7F8F8]">
+
+
+            <section class="absolute flex flex-col items-center w-[1170px] h-[597px]   top-[4rem] rounded-[2rem]">
+                <section class="flex flex-col justify-center items-center">
+                    <h1 class="flex justify-center items-center text-4xl font-semibold">Buy Tickets Only in simple
+                        3 Steps
+                    </h1>
+                    <p class="mt-[2rem]">Write Something Here</p>
+                </section>
+
+
+
+                <section id="bookingSection"
+                    class=" GreenLine Paribahan flex justify-center w-[1170px] h-[418px] bg-white  mt-8 shadow">
+
+                    <section class="absolute h-[72px]  flex justify-center items-center gap-[11rem] mr-[18rem] mt-4">
+                        <section class="flex justify-center">
+                            <section>
+                                <img src="images/bus-logo.png" class="w-[78px] h-[72px]  object-contain">
+                            </section>
+                            <section class="flex flex-col justify-center gap-2">
+                                <h1 class="text-4xl font-bold ml-3">GreenLine Paribahan</h1>
+                                <p class="ml-3">Coach-009-WEB | AC Buisiness</p>
+                            </section>
+                        </section>
+                        <section
+                            class="flex justify-center items-center w-[180px] h-[56px] text-xl font-bold text-green-500  border-green-500 bg-green-100 rounded-xl gap-2">
+                            <img src="images/seat-green.png">
+                            <p id="seatLeft">40</p>
+                            <p>Seats Left</p>
+                        </section>
+                    </section>
+
+                    <section class=" w-[808px] h-[258px] bg-gray-100 mt-32 mr-12">
+                        <section class=" ">
+                            <section class="flex justify-center items-center gap-[38rem]">
+                                <p class="text-xl font-semibold">Route</p>
+                                <p class="text-xl font-semibold lora">Dhaka-Sylhet</p>
+
+                            </section>
+                            <p class="mt-8 ml-3 mr-3">
+                                -------------------------------------------------------------------------------------------------------------------------
+                            </p>
+                            <section class=" mt-4 flex justify-center items-center gap-[35rem]">
+                                <p class="text-xl font-semibold">Departure Time</p>
+                                <p class="text-xl font-semibold lora">9.00 PM</p>
+                            </section>
+                            <p class="mt-8 ml-3 mr-3">
+                                -------------------------------------------------------------------------------------------------------------------------
+                            </p>
+                            <section class="flex justify-center items-center gap-[3rem] mt-3">
+                                <p
+                                    class="flex justify-center items-center font-semibold text-lg w-[232px] h-[56px] bg-gray-200 rounded-xl">
+                                    Boarding Ponit - Kadamtoli</p>
+                                <p
+                                    class="  flex justify-center items-center font-semibold text-lg w-[232px] h-[56px] bg-gray-200 rounded-xl">
+                                    Dropping Point- Mohakhali</p>
+                                <p
+                                    class=" flex justify-center items-center font-semibold text-lg w-[232px] h-[56px] bg-gray-200 rounded-xl">
+                                    Est. Time - 11 Hour</p>
+                            </section>
+                        </section>
+                    </section>
+                    <section>
+                        <img src="images/info-devider.png" class="w-[80px] h-[418px]">
+                    </section>
+
+                    <section class="flex flex-col justify-center items-center ml-2">
+                        <img src="images/fare.png">
+                        <section class="text-4xl font-extrabold lora">550 Taka</section>
+                        <section class="text-2xl font-normal">Per Seat</section>
+
+                    </section>
+                </section>
+            </section>
+            <section
+                class="relative flex justify-center  w-[1170px] h-[1015px]  top-[19rem] bg-white shadow rounded-[1.5rem]">
+
+                <section class="absolute mt-4 left-[0.5rem] bam_pasherta">
+                    <section class=" absolute w-[600px] h-[150px]  left-6 ">
+                        <h1 class="text-2xl font-semibold">Select Your Seat (4 Maximum)</h1>
+                        <p class="">
+                            ---------------------------------------------------------------------------------------------
+                        </p>
+                        <section class="flex justify-center items-center mt-2 gap-[29rem]">
+                            <button><img src="images/seat-gray.png"> Available</button>
+                            <button class="text-green-500"><img src="images/seat-green-filled.png">Selected</button>
+                        </section>
+                        <p class="">
+                            ---------------------------------------------------------------------------------------------
+                        </p>
+                    </section>
+                    <section class="relative mt-12 flex flex-col justify-center w-[680px] h-[990px] ">
+                        <section
+                            class="absolute flex flex-col justify-center top-[8rem] left-[32rem] w-[110px] h-[57px]  ">
+
+                            <img src="images/driver seat.svg" class="w-[110px] h-[56px] ">
+
+                        </section>
+                        <section class="relative  left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">A</p>
+                                <button id="a1" class="seats btn w-[110px] h-[56px] ml-5">A1</button>
+                                <button id="a2" class="seats btn w-[110px] h-[56px] ml-8">A2</button>
+                                <button id="a3" class="seats btn w-[110px] h-[56px] ml-16">A3</button>
+                                <button id="a4" class="seats btn w-[110px] h-[56px] ml-8">A4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[1.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">B</p>
+                                <button id="b1" class="btn w-[110px] h-[56px] ml-[1.2rem] seats">B1</button>
+                                <button id="b2" class="btn w-[110px] h-[56px] ml-8 seats">B2</button>
+                                <button id="b3" class="btn w-[110px] h-[56px] ml-16 seats">B3</button>
+                                <button id="b4" class="btn w-[110px] h-[56px] ml-8 seats">B4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[2.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">C</p>
+                                <button id="c1" class="btn w-[110px] h-[56px] ml-[1.2rem] seats ">C1</button>
+                                <button id="c2" class="btn w-[110px] h-[56px] ml-8 seats">C2</button>
+                                <button id="c3" class="btn w-[110px] h-[56px] ml-16 seats">C3</button>
+                                <button id="c4" class="btn w-[110px] h-[56px] ml-8 seats">C4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[3.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">D</p>
+                                <button id="d1" class="btn w-[110px] h-[56px] ml-[1.1rem] seats">D1</button>
+                                <button id="d2" class="btn w-[110px] h-[56px] ml-8 seats">D2</button>
+                                <button id="d3" class="btn w-[110px] h-[56px] ml-16 seats">D3</button>
+                                <button id="d4" class="btn w-[110px] h-[56px] ml-8 seats">D4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[4.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">E</p>
+                                <button id="e1" class="btn w-[110px] h-[56px] ml-[1.29rem] seats">E1</button>
+                                <button id="e2" class="btn w-[110px] h-[56px] ml-8 seats">E2</button>
+                                <button id="e3" class="btn w-[110px] h-[56px] ml-16 seats">E3</button>
+                                <button id="e4" class="btn w-[110px] h-[56px] ml-8 seats">E4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[5.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">F</p>
+                                <button id="f1" class="btn w-[110px] h-[56px] ml-[1.29rem] seats">F1</button>
+                                <button id="f2" class="btn w-[110px] h-[56px] ml-8 seats">F2</button>
+                                <button id="f3" class="btn w-[110px] h-[56px] ml-16 seats">F3</button>
+                                <button id="f4" class="btn w-[110px] h-[56px] ml-8 seats">F4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[6.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">G</p>
+                                <button id="g1" class="btn w-[110px] h-[56px] ml-[1.1rem] seats">G1</button>
+                                <button id="g2" class="btn w-[110px] h-[56px] ml-8 seats">G2</button>
+                                <button id="g3" class="btn w-[110px] h-[56px] ml-16 seats">G3</button>
+                                <button id="g4" class="btn w-[110px] h-[56px] ml-8 seats">G4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[7.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">H</p>
+                                <button id="h1" class="btn w-[110px] h-[56px] ml-[1.06rem] seats">H1</button>
+                                <button id="h2" class="btn w-[110px] h-[56px] ml-8 seats">H2</button>
+                                <button id="h3" class="btn w-[110px] h-[56px] ml-16 seats">H3</button>
+                                <button id="h4" class="btn w-[110px] h-[56px] ml-8 seats">H4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[8.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">I</p>
+                                <button id="i1" class="btn w-[110px] h-[56px] ml-[1.48rem] seats">I1</button>
+                                <button id="i2" class="btn w-[110px] h-[56px] ml-8 seats">I2</button>
+                                <button id="i3" class="btn w-[110px] h-[56px] ml-16 seats">I3</button>
+                                <button id="i4" class="btn w-[110px] h-[56px] ml-8 seats">I4</button>
+                            </section>
+                        </section>
+
+                        <section class="relative top-[9.5rem] left-[1rem] w-[650px] h-[57px]">
+                            <section class="absolute flex justify-center items-center">
+                                <p class="ml-2">J</p>
+                                <button id="j1" class="seats btn w-[110px] h-[56px] ml-[1.45rem] seats">J1</button>
+                                <button id="j2" class="seats btn w-[110px] h-[56px] ml-8 seats">J2</button>
+                                <button id="j3" class="seats btn w-[110px] h-[56px] ml-16 seats">J3</button>
+                                <button id="j4" class="seats btn w-[110px] h-[56px] ml-8 seats">J4</button>
+                            </section>
+                        </section>
+                    </section>
+                </section>
+                <section class="majher_line mt-3 absolute right-[31rem]">
+                    <img src="images/Line 1.png">
+                </section>
+
+                <section class="dan_pasherta absolute w-[460px] h-[1000px]  right-[0.5rem]">
+                    <h1 class="text-2xl mt-4  ml-2 font-semibold">Selected Seats</h1>
+                    <p class="ml-2">----------------------------------------------------------------------</p>
+                    <section class="relative w-[430px] h-[335px] ml-4 mt-2 bg-[#F7F8F8] rounded-2xl shadow ">
+                        <section
+                            class="absolute mt-2 w-[425px] h-[19px] flex justify-center items-center gap-[9.5rem] ">
+                            <h1 class="font-semibold">Seat</h1>
+                            <h1 class="font-semibold">Class</h1>
+                            <h1 class="font-semibold">Price</h1>
+
+                        </section>
+                        <p class="absolute mt-8">-------------------------------------------------------------------
+                        </p>
+                        <section class="absolute mt-12 w-[435px] h-[107px] flex flex-col  ">
+
+                            <section id="" class=" flex justify-between  w-[435px] h-[25px]">
+                                <h1 id="1" class=" font-semibold">
+
+                                </h1>
+                                <h1 class="row1 hidden font-semibold">
+                                    Economy
+                                </h1>
+                                <h1 class="row1 hidden font-semibold">
+                                    550
+                                </h1>
+                            </section>
+
+                            <section id="" class=" flex justify-between   w-[435px] h-[25px]">
+                                <h1 id="2" class="font-semibold">
+
+                                </h1>
+                                <h1 class="row2 hidden font-semibold">
+                                    Economy
+                                </h1>
+                                <h1 class="row2 hidden font-semibold">
+                                    550
+                                </h1>
+                            </section>
+                            <section id="" class=" flex justify-between   w-[435px] h-[25px]">
+                                <h1 id="3" class=" font-semibold">
+
+                                </h1>
+                                <h1 class="row3 hidden font-semibold">
+                                    Economy
+                                </h1>
+                                <h1 class="row3 hidden font-semibold">
+                                    550
+                                </h1>
+                            </section>
+                            <section id="" class=" flex justify-between   w-[435px] h-[25px]">
+                                <h1 id="4" class=" font-semibold">
+
+                                </h1>
+                                <h1 class="row4 hidden font-semibold">
+                                    Economy
+                                </h1>
+                                <h1 class="row4 hidden font-semibold">
+                                    550
+                                </h1>
+                            </section>
+                        </section>
+
+                        <section class="absolute mt-[10rem] w-[424px] h-[19px] flex justify-between items-center ">
+                            <h1 class="font-semibold">Total Price</h1>
+                            <section class="flex justify-between gap-1">
+                                <h1 class="font-normal">BDT</h1>
+                                <h1 id="totalPrice" class="font-semibold"></h1>
+                            </section>
+
+                        </section>
+                        <p class="absolute mt-[9rem]">
+                            -------------------------------------------------------------------
+                        </p>
+
+                        <section
+                            class="absolute flex items-center  w-[410px] h-[56px] mt-[13rem] ml-2 px-2 bg-white rounded-lg shadow-sm">
+                            <input type="text" placeholder="Have any coupon?" id="coupon"
+                                class="flex-1 bg-transparent outline-none text-gray-500 px-4 text-base" />
+                            <button id="couponGain"
+                                class="bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-2  rounded-lg transition">
+                                Apply
+                            </button>
+                        </section>
+
+                        <section
+                            class="absolute mt-[18rem] w-[424px] h-[19px] flex justify-center items-center gap-[16em] ">
+                            <h1 class="font-bold">Grand Total</h1>
+                            <section class="flex justify-between gap-1">
+                                <h1 class="font-bold">BDT</h1>
+                                <h1 id="grandPrice" class="font-bold"></h1>
+                            </section>
+
+                        </section>
+
+                    </section>
+
+                    <section class="absolute left-[1rem] w-[433px] h-[99px] mt-8">
+                        <h1 class="text-lg font-semibold">Passensers Name*</h1>
+                        <input type="text" placeholder="Enter Your Name" id="name"
+                            class="flex-1 bg-transparent outline-none text-gray-500 px-4 text-base mt-2 border w-[433px] h-[64px] rounded-xl" />
+                    </section>
+
+                    <section class="absolute left-[1rem] w-[433px] h-[99px] mt-40">
+                        <h1 class="text-lg font-semibold">Phone Number*</h1>
+                        <input type="number" placeholder="Enter Your Number" id="number"
+                            class="flex-1 bg-transparent outline-none text-gray-500 px-4 text-base mt-2 border w-[433px] h-[64px] rounded-xl" />
+                    </section>
+
+
+                    <button id="next"
+                        class="absolute bottom-16 ml-4 w-[433px] h-[65px] text-2xl font-bold text-white bg-green-500 hover:bg-green-600 rounded-xl transition">
+                        Next
+                    </button>
+                    <section
+                        class="absolute flex justify-center items-center w-[351px] h-[19px] bottom-[1rem] ml-12 gap-[5rem]">
+                        <p class="underline ">Terms and Conditions</p>
+                        <p class="underline ">Cancel Policy</p>
+
+                    </section>
+                </section>
+            </section>
+
+        </section>
+
+
+        <section class="border-2 flex flex-col  justify-center items-center top-[1rem] bg-black w-full h-[457px]">
+            <section class="flex justify-center items-center w-[1170px] h-[100px] text-white gap-[31rem]">
+                <section class="flex flex-col justify-center gap-2">
+                    <h1 class="text-4xl font-bold">Easy Ticket</h1>
+                    <p class="text-xl ">Easy ticket is digital platform to make your daily commuting better.
+                    </p>
+                </section>
+                <section class="flex flex-col justify-center gap-2">
+                    <h1 class="text-[1.2rem]">Download our app</h1>
+                    <button>
+                        <img class="w-[189px] h-[56px]" src="images/get it on google play.png">
+                    </button>
+                </section>
+            </section>
+            <img src="images/flat line.png" class="mt-[2rem]">
+            <section class="flex justify-center mt-2 gap-[24rem] text-white">
+                <h1>all rights reserved, Easy Ticket services limited.2026</h1>
+                <section class="">
+                    <a href="#" class="font-medium mr-2">Terms & Conditions</a>
+                    <a href="#" class="font-medium mr-2">Return & Refund Policy</a>
+                    <a href="#" class="font-medium mr-2">Privacy Policy</a>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <section id="purchased" class="purchased w-full h-full hidden">
+
+        <section class="header flex items-center justify-center ml-28 w-[1300px] h-[56px]  gap-80 mt-8">
+            <img src="images/logo.png" class="w-[90px] h-[90px]">
+            <section class="flex items-center justify-center gap-20 text-1.5xl font-semibold">
+                <button>Home</button>
+                <button>About</button>
+                <button>Contact Us</button>
+                <button>Search</button>
+            </section>
+            <section
+                class="border border-green-500 bg-green-100 w-[110px] h-[50px] rounded-lg flex justify-center items-center">
+                <button class="flex justify-center items-center gap-2">
+                    <h1 class="text-xl font-bold text-green-500 pb-1">Bus</h1>
+                    <img src="images/bus-icon.png" class="w-6 h-6">
+                </button>
+            </section>
+        </section>
+        <section class=" bg-gray-100  p-32 mt-8">
+            <section class="bg-white shadow-md px-10 py-12 text-center max-w-xl mx-auto mt-8 rounded-2xl">
+
+                <section>
+                    <img src="images/success.png" alt="Success" class="w-32 h-32 mx-auto mb-6">
+                </section>
+
+
+                <section class="text-green-600 text-2xl font-bold mb-2">
+                    SUCCESS
+                </section>
+
+
+                <section class="text-lg font-semibold text-gray-800 mb-2">
+                    Thank you for Booking Our Bus Seats. We are working hard to find the best service and deals for you.
+                </section>
+
+
+                <section class="text-gray-600 mb-6">
+                    Shortly you will find a confirmation in your email.
+                </section>
+
+
+                <section>
+                    <button id="continue"
+                        class="bg-green-500 text-white text-xl px-6 py-2 rounded hover:bg-green-600 transition">
+                        Continue
+                    </button>
+                </section>
+
+            </section>
+        </section>
+
+        <section class="border-2 flex flex-col  justify-center items-center top-[1rem] bg-black w-full h-[457px]">
+            <section class="flex justify-center items-center w-[1170px] h-[100px] text-white gap-[31rem]">
+                <section class="flex flex-col justify-center gap-2">
+                    <h1 class="text-4xl font-bold">Easy Ticket</h1>
+                    <p class="text-xl ">Easy ticket is digital platform to make your daily commuting better.
+                    </p>
+                </section>
+                <section class="flex flex-col justify-center gap-2">
+                    <h1 class="text-[1.2rem]">Download our app</h1>
+                    <button>
+                        <img class="w-[189px] h-[56px]" src="images/get it on google play.png">
+                    </button>
+                </section>
+            </section>
+            <img src="images/flat line.png" class="mt-[2rem]">
+            <section class="flex justify-center mt-2 gap-[24rem] text-white">
+                <h1>all rights reserved, Easy Ticket services limited.2026</h1>
+                <section class="">
+                    <a href="#" class="font-medium mr-2">Terms & Conditions</a>
+                    <a href="#" class="font-medium mr-2">Return & Refund Policy</a>
+                    <a href="#" class="font-medium mr-2">Privacy Policy</a>
+                </section>
+            </section>
+        </section>
+
+
+    </section>
+    <script src="styles/script.js"></script>
+    <script src="styles/utility.js"></script>
+</body>
+
+</html>
